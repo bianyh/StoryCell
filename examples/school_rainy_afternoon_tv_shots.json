@@ -1,0 +1,140 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "title": "rainy_classroom",
+      "subtitle": "八月末的雨，把体育课改成了自习。",
+      "still": "Rainy late-August afternoon in a Chinese high-school classroom, rows of students quietly rushing homework, rain streaking the windows, humid heat in the air, Luo Huan seated near the back row with Gu Yu nearby, paper worksheets spread across desks, quiet exam-season pressure.",
+      "motion": "A slow establishing push across the rainy classroom, students keep writing, rain slides down the windows, Luo Huan and Gu Yu are visible near the back row.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s02",
+      "title": "chemistry_struggle",
+      "subtitle": "洛欢被理科题折磨得头昏脑涨。",
+      "still": "Close medium shot of Luo Huan at her desk, white fingers in her damp black hair, eyes lowered, struggling over science homework and a chemistry exercise book with no readable text, pencils and unfinished worksheets around her, rain-gray classroom light.",
+      "motion": "Luo Huan keeps one hand in her hair, stares down at the problem, writes one hesitant line, then pauses in visible exhaustion.",
+      "cast": ["luohuan"]
+    },
+    {
+      "id": "s03",
+      "title": "answer_book",
+      "subtitle": "谷雨借到答案，洛欢却嫌班长化学太差。",
+      "still": "Gu Yu slides into the seat beside Luo Huan holding a thin answer booklet, excited and mischievous; Luo Huan does not lift her eyes, unimpressed, classroom desks and rainy windows behind them.",
+      "motion": "Gu Yu leans in happily with the answer booklet, Luo Huan barely looks up and gives a dry dismissive reaction, their friendship casual and familiar.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s04",
+      "title": "first_rank_shadow",
+      "subtitle": "玩笑刚落，门口掠过一个高瘦背影。",
+      "still": "After the bell, Luo Huan lies tired on her desk while Gu Yu jokes beside her; through the classroom doorway a tall slim teenage boy's back passes by in soft blur, classmates still packing papers, rainy corridor outside.",
+      "motion": "Luo Huan lifts one sleepy eyelid, Gu Yu points toward the doorway, the tall boy's blurred back crosses the door frame and disappears.",
+      "cast": ["luohuan", "guyu", "jiang"]
+    },
+    {
+      "id": "s05",
+      "title": "hua_shi_notes",
+      "subtitle": "花时送来的答案，被洛欢随手丢到一边。",
+      "still": "A classmate places a neat stack of answer notes on Luo Huan's desk; Gu Yu flips through them with bright surprise; Luo Huan pushes them aside with a helpless annoyed expression, rainy classroom atmosphere.",
+      "motion": "The notes land on the desk, Gu Yu opens them eagerly, Luo Huan nudges the stack aside and leans back, unwilling to copy.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s06",
+      "title": "after_school_message",
+      "subtitle": "放学后，妈妈开会，洛欢含着橙子糖出校门。",
+      "still": "After school at the wet school gate, Luo Huan checks a phone message, puts the phone away, unwraps an orange lollipop and bites it; Gu Yu leans close with an excited shopping idea, rain still falling.",
+      "motion": "Luo Huan reads the phone, tucks it away, brings an orange lollipop to her mouth, Gu Yu steps into frame with eager energy.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s07",
+      "title": "mall_milk_tea",
+      "subtitle": "两人买奶茶，坐公交去了太华商城。",
+      "still": "Rainy city bus stop and mall street montage feeling, Luo Huan and Gu Yu hold milk tea cups, schoolbags on shoulders, damp uniforms, city bus and shopping mall lights in the background, teenage freedom after school.",
+      "motion": "The two girls walk with milk tea under the rainy street lights, a bus passes behind them, mall lights shimmer on wet pavement.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s08",
+      "title": "internet_cafe",
+      "subtitle": "网吧里，谷雨打游戏，洛欢追没看完的动画。",
+      "still": "A small internet cafe with rows of computers, Luo Huan wearing headphones and watching a colorful old cartoon on her monitor with no readable screen text, Gu Yu gaming beside her, desserts on the desk, cozy stolen-hour mood.",
+      "motion": "Computer light flickers on their faces, Luo Huan watches intently, Gu Yu works the keyboard and mouse, a phone vibrates near Luo Huan's schoolbag.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s09",
+      "title": "rain_shortcut",
+      "subtitle": "爸爸催回家，谷雨提议抄近路。",
+      "still": "Outside the internet cafe in steady rain, Luo Huan and Gu Yu hurry out with schoolbags, one holding a phone with a worried look, gray sky and wet street around them, Gu Yu gestures toward a narrow shortcut alley.",
+      "motion": "The girls step into the rain, Luo Huan glances at her phone anxiously, Gu Yu points toward the narrow alley and pulls her along.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s10",
+      "title": "lost_alleys",
+      "subtitle": "十分钟后，她们迷失在弯弯绕绕的小巷。",
+      "still": "Two schoolgirls stand in winding old rainy alleys among low shabby shops and broken signboards with no readable text, Luo Huan looks at phone navigation with a flat expression, Gu Yu sweats nervously despite the rain.",
+      "motion": "Rain falls through the maze-like alleys, Luo Huan raises the phone uselessly, Gu Yu looks around and tries to explain herself.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s11",
+      "title": "shop_woman",
+      "subtitle": "小杂货铺里，女人抬眼问她们想买什么。",
+      "still": "Interior of a cramped old grocery shop, long counter in the middle, chest freezer at one side, faint smoke in the air, loud television glow, the curvy fortyish shop woman in green dress and red sun jacket sits under shelves eating sunflower seeds, Luo Huan and Gu Yu enter carefully.",
+      "motion": "The shop woman turns her head and appraises the two girls, Gu Yu freezes mid-question, Luo Huan notices the freezer and prepares to buy something.",
+      "cast": ["luohuan", "guyu", "woman"]
+    },
+    {
+      "id": "s12",
+      "title": "icecream_freezer",
+      "subtitle": "洛欢低下头，在冰柜里挑了几个小奶糕。",
+      "still": "Luo Huan lowers her head and leans over an open chest freezer in the small rainy shop, carefully choosing several cheap small milk ice creams from sparse low-cost wrappers, cold mist over the freezer, Gu Yu nearby also preparing to pick some.",
+      "motion": "Luo Huan gently sorts through the cheap ice cream packets and picks several small milk bars, cold mist drifts, rain moves outside the doorway.",
+      "cast": ["luohuan", "guyu"]
+    },
+    {
+      "id": "s13",
+      "title": "paying_for_icecream",
+      "subtitle": "女人报了价，谷雨趁机问路。",
+      "still": "At the shop counter, the woman stuffs cheap ice creams into two thin plastic bags, Luo Huan lowers her head to pay with her phone, Gu Yu leans forward asking directions, freezer and shelves visible in the cramped shop.",
+      "motion": "The woman bags the ice creams, Luo Huan taps her phone to pay, Gu Yu asks for directions with cautious hope.",
+      "cast": ["luohuan", "guyu", "woman"]
+    },
+    {
+      "id": "s14",
+      "title": "jiang_enters",
+      "subtitle": "有人进店，女人尖声问他爸回来了没。",
+      "still": "A tall slim teenage boy, Jiang Zhihan, steps into the small shop from the rainy doorway; the shop woman turns sharply toward him, Luo Huan is still paying at the counter, Gu Yu secretly nudges her arm, tense quiet moment.",
+      "motion": "Jiang Zhihan enters through the rain, the woman snaps a question at him, Gu Yu nudges Luo Huan, Luo Huan begins to lift her eyes.",
+      "cast": ["luohuan", "guyu", "jiang", "woman"]
+    },
+    {
+      "id": "s15",
+      "title": "pale_boy",
+      "subtitle": "少年低垂着长睫，伸手关上冰柜。",
+      "still": "Close cinematic shot of Jiang Zhihan inside the shop, tall and thin, pale skin, slightly long black hair shading his eyes, white shirt collar loosened, long white fingers reaching to close the freezer door; Luo Huan watches from the side in quiet surprise.",
+      "motion": "Jiang Zhihan lowers his lashes and reaches to close the freezer, his pale fingers moving carefully, Luo Huan's attention catches on him.",
+      "cast": ["luohuan", "jiang"]
+    },
+    {
+      "id": "s16",
+      "title": "look_back_rain",
+      "subtitle": "雨幕外，洛欢忍不住回头看他。",
+      "still": "Luo Huan and Gu Yu step out of the shop holding plastic bags of ice cream, rain curtain between them and the doorway; Luo Huan looks back through misty rain and sees Jiang Zhihan bending to tidy a plastic stool, dark school trousers visible.",
+      "motion": "The girls walk into the rain, Luo Huan turns her head back, through the rainy doorway Jiang Zhihan bends to tidy a plastic stool.",
+      "cast": ["luohuan", "guyu", "jiang"]
+    },
+    {
+      "id": "s17",
+      "title": "name_revealed",
+      "subtitle": "谷雨说他叫江知寒。洛欢拖长语调：还，挺帅的。",
+      "still": "Outside in the rainy alley, Gu Yu looks at Luo Huan with teasing knowing eyes, Luo Huan holds the ice cream bag and orange lollipop with a small amused smile, the old shop glows behind them in the rain.",
+      "motion": "Gu Yu teases Luo Huan with a knowing look, Luo Huan smiles slightly with the lollipop and ice cream bag, rain continues behind them.",
+      "cast": ["luohuan", "guyu"]
+    }
+  ]
+}

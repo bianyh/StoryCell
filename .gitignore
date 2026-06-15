@@ -1,0 +1,40 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and editor state
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Generated StoryCell outputs
+runs/
+outputs/
+tmp/
+*.log
+
+# Large local model/checkpoint assets
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Generated media artifacts
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp

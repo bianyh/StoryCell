@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "slug": "novel_1_exact_opening",
+    "title": "第1章开篇 - 原文音频对齐样片",
+    "source_text": "examples/1.txt",
+    "audio_timeline": "runs/novel_1_exact_v1/exact_text_audio/novel_1_exact_audio_timeline.json",
+    "audio_start": 0.0,
+    "audio_end": 120.936,
+    "visual_note": "Video shots are designed to follow the exact source-text narration timeline. Subtitles and audio are verbatim from the provided local text file."
+  },
+  "characters": {
+    "luxuan": "Lu Xuan: 18-year-old Chinese freshman at Yanjing University, clean normal campus appearance, short black hair slightly messy from stress but not dirty, white shirt under a dark casual jacket; initially pale and emotionally exhausted, after system enhancement he becomes sharper, cleaner, more handsome and confident, bright clear eyes, restrained anger beneath calm.",
+    "zhang_yining": "Zhang Yining: 18-year-old Chinese university freshman and class beauty, pink long hair with soft waves, white camisole-style top under a light cardigan and pink-white pleated skirt, sweet public smile but calculating eyes.",
+    "advisor": "Liu Hanyan: elegant female university counselor in her early thirties, neat suit, microphone in hand, professional and composed on the lecture hall podium.",
+    "students": "Chinese university freshmen in a large lecture hall, youthful faces, casual campus clothes, notebooks and phones, background only."
+  },
+  "shots": [
+    {
+      "id": "o001",
+      "title": "chapter_city_establish",
+      "subtitle": "原文音频 0.0-5.0 秒",
+      "still": "Opening establishing shot of modern Beijing, China, early morning blue-gray city light, distant university district, clean cinematic drama atmosphere, no readable signs, no title card.",
+      "motion": "Slow aerial-like push toward a prestigious university campus in Yanjing, calm before the story begins.",
+      "cast": []
+    },
+    {
+      "id": "o002",
+      "title": "lecture_hall_establish",
+      "subtitle": "原文音频 5.0-10.0 秒",
+      "still": "Wide cinematic shot inside a large Yanjing University tiered lecture hall, rows of freshmen listening, counselor on podium with microphone, morning light through high windows, realistic campus drama.",
+      "motion": "Slow push through the lecture hall, students shift quietly, the counselor speaks at the podium.",
+      "cast": ["advisor", "students"]
+    },
+    {
+      "id": "o003",
+      "title": "phone_camera_success",
+      "subtitle": "原文音频 10.0-15.3 秒",
+      "still": "Close shot from behind Lu Xuan's shoulder, his smartphone camera aimed across the lecture hall at Zhang Yining laughing with a female classmate; phone screen visible but with no readable text, tense secretive framing.",
+      "motion": "Lu Xuan steadies the phone, Zhang Yining laughs in the distance, a subtle virtual shutter moment freezes the tension.",
+      "cast": ["luxuan", "zhang_yining", "students"]
+    },
+    {
+      "id": "o004",
+      "title": "zhang_yining_smile",
+      "subtitle": "原文音频 15.4-20.4 秒",
+      "still": "Medium close shot of Zhang Yining in the front rows, pink hair, sweet bright smile as she talks with a classmate, sunlight catching her face; the smile looks charming to others but subtly false from Lu Xuan's perspective.",
+      "motion": "Zhang Yining turns slightly in profile and smiles while speaking, classmates around her blur softly.",
+      "cast": ["zhang_yining", "students"]
+    },
+    {
+      "id": "o005",
+      "title": "luxuan_hateful_gaze",
+      "subtitle": "原文音频 20.4-25.4 秒",
+      "still": "Close shot of Lu Xuan seated in the lecture hall, eyes fixed on Zhang Yining, face pale and tense, a quiet storm of hatred and memory behind his controlled expression.",
+      "motion": "Lu Xuan's eyes narrow, his hand tightens around the phone, lecture hall noise fades into pressure.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o006",
+      "title": "system_analysis_overlay",
+      "subtitle": "原文音频 25.4-31.3 秒",
+      "still": "Stylized realistic shot of Lu Xuan's phone and face, dark phone interface glow reflected in his eyes, abstract translucent system-like panels without readable words, cold digital tension in the lecture hall.",
+      "motion": "Faint dark interface light pulses on the phone, Lu Xuan watches without blinking, the classroom remains still around him.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o007",
+      "title": "falling_memory_wind",
+      "subtitle": "原文音频 31.4-36.4 秒",
+      "still": "Dreamlike flashback image of a young man falling through dark night air above a city rooftop, blurred wind, no gore, symbolic memory of despair, cinematic and respectful.",
+      "motion": "The camera drops through cold wind and city lights, then blooms into white glare.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o008",
+      "title": "waking_in_class",
+      "subtitle": "原文音频 36.4-41.4 秒",
+      "still": "Lu Xuan jolts upright at his desk in the lecture hall, harsh white light in his eyes, classmates around him young and unaware, counselor blurred at the podium.",
+      "motion": "Lu Xuan snaps upright, breath catching, the classroom rushes back into focus.",
+      "cast": ["luxuan", "students", "advisor"]
+    },
+    {
+      "id": "o009",
+      "title": "familiar_classroom",
+      "subtitle": "原文音频 41.4-46.4 秒",
+      "still": "Point-of-view-like sweep of familiar tiered lecture hall: podium, counselor speaking, freshmen with notebooks, morning light, everything feels impossibly familiar to Lu Xuan.",
+      "motion": "Camera pans across the podium and rows of students as if Lu Xuan is trying to understand where he is.",
+      "cast": ["advisor", "students"]
+    },
+    {
+      "id": "o010",
+      "title": "young_classmates",
+      "subtitle": "原文音频 46.4-51.4 秒",
+      "still": "Rows of young university freshmen in a lecture hall, casual clothes, clean faces, early-semester energy, Lu Xuan half-visible in foreground turning his head in disbelief.",
+      "motion": "Students whisper and take notes, Lu Xuan scans their youthful faces, disorientation growing.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o011",
+      "title": "realization_rebirth",
+      "subtitle": "原文音频 51.4-56.0 秒",
+      "still": "Tight close-up of Lu Xuan's face as the realization hits: he may have returned to freshman year. White classroom light, trembling breath, shock turning into impossible hope.",
+      "motion": "Lu Xuan's pupils shift, his lips part slightly, the camera pushes closer as the thought of rebirth lands.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o012",
+      "title": "cold_system_voice",
+      "subtitle": "原文音频 56.0-61.0 秒",
+      "still": "Lu Xuan frozen in the lecture hall while the world around him dims slightly, a cold mechanical presence suggested by faint geometric light around his head, no readable text.",
+      "motion": "Ambient classroom motion slows, a faint cold light forms near Lu Xuan, then stabilizes.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o013",
+      "title": "grievance_binding",
+      "subtitle": "原文音频 61.0-66.0 秒",
+      "still": "Symbolic close shot of Lu Xuan's clenched fist on the desk beside a smartphone, veins tense, notebook pages trembling slightly; dark memories and resentment implied by lighting.",
+      "motion": "His fist tightens once, the phone screen emits a cold pulse, paper edges flutter subtly.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o014",
+      "title": "phone_bound_app",
+      "subtitle": "原文音频 66.0-71.0 秒",
+      "still": "Close-up of Lu Xuan's smartphone on the lecture hall desk, a new dark minimalist app icon visible but no readable text, his fingers hovering over it.",
+      "motion": "The phone screen wakes, a dark icon seems to appear among other blurred app shapes, Lu Xuan's finger hesitates.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o015",
+      "title": "rebirth_confirmed",
+      "subtitle": "原文音频 71.0-76.0 秒",
+      "still": "Lu Xuan looking down at his phone, shock changing into fierce excitement, classroom light cutting across his face, classmates unaware behind him.",
+      "motion": "Lu Xuan inhales sharply, his expression shifts from disbelief to controlled exhilaration.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o016",
+      "title": "black_app_instruction",
+      "subtitle": "原文音频 76.0-81.0 秒",
+      "still": "Over-shoulder view of Lu Xuan holding the phone low under the desk, camera-like dark app interface abstractly visible without readable words, secret system atmosphere.",
+      "motion": "His thumb slowly opens the dark app, interface light reflects in his eyes.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o017",
+      "title": "first_gift_question",
+      "subtitle": "原文音频 81.0-86.0 秒",
+      "still": "Lu Xuan in side profile at his lecture hall seat, thinking intensely, a faint transparent interface glow hanging before him, students and counselor softly blurred.",
+      "motion": "The interface glow flickers, Lu Xuan glances from it to his own hand, pulse quickening.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o018",
+      "title": "heart_racing",
+      "subtitle": "原文音频 86.0-91.0 秒",
+      "still": "Close-up of Lu Xuan's hand over his chest and phone in the other hand, breath unsteady, excitement and disbelief in the lecture hall shadows.",
+      "motion": "His breathing quickens, fingers tremble, the phone screen glow brightens subtly.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o019",
+      "title": "past_pain_tide",
+      "subtitle": "原文音频 91.0-96.0 秒",
+      "still": "Emotional montage-like classroom shot: Lu Xuan sits still while faint ghosted impressions of online abuse and isolation are suggested by blurred phone screens and shadowed students, no readable text.",
+      "motion": "Shadowy memories ripple around Lu Xuan, then recede as hope returns to his face.",
+      "cast": ["luxuan", "students"]
+    },
+    {
+      "id": "o020",
+      "title": "open_now",
+      "subtitle": "原文音频 96.0-101.0 秒",
+      "still": "Lu Xuan leaning forward at the desk, jaw tight, silently commanding the system in his mind, intense close framing, phone clenched in his hand.",
+      "motion": "He gives a tiny decisive nod, thumb tightening around the phone, as if saying open it now.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o021",
+      "title": "gift_package_open",
+      "subtitle": "原文音频 101.0-106.0 秒",
+      "still": "Stylized but realistic view of a faint golden system reward light reflecting on Lu Xuan's face and phone, lecture hall background dimmed, no readable text.",
+      "motion": "A warm golden pulse rises from the phone and washes across Lu Xuan's face.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o022",
+      "title": "hope_breaks_pain",
+      "subtitle": "原文音频 106.0-111.0 秒",
+      "still": "Lu Xuan's face in close-up, past despair dissolving into fierce hope, eyes wet but focused, morning classroom light now warmer.",
+      "motion": "His expression steadies, eyes sharpen, the color temperature subtly warms.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o023",
+      "title": "trembling_fingers",
+      "subtitle": "原文音频 111.0-116.0 秒",
+      "still": "Close shot of Lu Xuan's trembling fingers hovering over the phone on the lecture hall desk, knuckles tense, notebook and pen beside it.",
+      "motion": "His fingers tremble, then slowly curl with resolve around the phone.",
+      "cast": ["luxuan"]
+    },
+    {
+      "id": "o024",
+      "title": "command_open",
+      "subtitle": "原文音频 116.0-120.9 秒",
+      "still": "Lu Xuan in a tight dramatic close-up, quietly mouthing a command to open the gift package, classroom falling silent around him, phone glow in his eyes.",
+      "motion": "Lu Xuan silently speaks the command, the phone emits a final pulse as the shot prepares to cut.",
+      "cast": ["luxuan"]
+    }
+  ]
+}

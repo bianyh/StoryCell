@@ -1,0 +1,111 @@
+{
+  "title": "雨巷小店",
+  "logline": "两个高中女生雨中迷路，走进破旧小店问路，洛欢第一次看见传闻中的年级第一江知寒。",
+  "script": "雨声压着傍晚的小巷。洛欢和谷雨走进一家狭小旧店，先买雪糕缓和尴尬。扫码付款时，洛欢听见女人问男生父亲是否回来。她抬头，看见高瘦苍白的少年站在冰柜旁，白衬衫被雨气映得发冷。谷雨用眼神示意她看过去，那个名字还没说出口，洛欢已经记住了他的背影。",
+  "style_bible": {
+    "visual_style": "Premium live-action Chinese youth TV drama, photorealistic actors, cinematic rain atmosphere, restrained performance, production-designed realistic school-era street shop, no anime, no manju, no cartoon, no flat storyboard.",
+    "color_palette": "Cool blue-gray rainy alley, wet black pavement, muted shop shelves, old green and red clothing accents, warm amber freezer and shop practical lights against cold rain.",
+    "lighting": "Natural rainy dusk through shop doorway, soft fluorescent freezer glow, warm practical bulb over shelves, subtle rim light on wet hair and pale skin, realistic contrast without overexposure.",
+    "camera": "Horizontal 16:9 TV drama framing, tripod or slow dolly, 35mm to 50mm lens language, medium-wide establishing then restrained reaction and reveal, no handheld vlog, no livestream, no title cards.",
+    "consistency_rules": [
+      "洛欢 is a teenage Chinese high-school girl with fair skin, clean youthful face, long dark hair tied loosely after school, simple white school blouse, dark school trousers, schoolbag, orange lollipop as a small prop.",
+      "谷雨 is 洛欢's teenage Chinese schoolgirl friend, lively expression, short dark hair or ponytail, same schoolwear with a backpack, more animated body language.",
+      "江知寒 is a tall slim teenage Chinese schoolboy, slightly long black hair falling near his eyes, pale face, high nose bridge, lowered long lashes, quiet and distant, simple white shirt with a few collar buttons open, dark Dechuan high-school trousers.",
+      "小店女人 is a forty-something Chinese woman, curvy figure, long curled hair, heavy makeup, green dress under a red sun-protection jacket, sharp impatient gaze.",
+      "The shop is cramped and old: freezer cabinet, low shelves, plastic bags, cheap ice cream wrappers, TV noise implied offscreen, faint smoke in the air, wet doorway behind the girls.",
+      "花时 is not visible in this probe."
+    ]
+  },
+  "characters": [
+    {
+      "name": "洛欢",
+      "age": "teenage high-school student",
+      "appearance": "fair-skinned Chinese schoolgirl, clean youthful face, long dark hair slightly damp from rain, bright but tired eyes",
+      "wardrobe": "white school blouse, dark high-school trousers, schoolbag, small orange lollipop prop",
+      "behavior": "sleepy, casual, observant, quick to hide curiosity",
+      "voice": "soft teenage girl voice, relaxed but alert"
+    },
+    {
+      "name": "谷雨",
+      "age": "teenage high-school student",
+      "appearance": "lively Chinese schoolgirl with short dark hair or ponytail, expressive eyes, rain-damp bangs",
+      "wardrobe": "white school blouse, dark high-school trousers, backpack",
+      "behavior": "talkative, energetic, nervous when lost, uses exaggerated eye signals",
+      "voice": "bright teenage girl voice, fast and animated"
+    },
+    {
+      "name": "江知寒",
+      "age": "teenage high-school student",
+      "appearance": "tall slim Chinese schoolboy, pale face, slightly long black hair covering part of his eyes, high nose bridge, lowered long lashes, quiet expression",
+      "wardrobe": "simple white shirt with several collar buttons open, dark Dechuan high-school trousers",
+      "behavior": "reserved, quiet, avoids eye contact, moves carefully and lightly",
+      "voice": "low clean teenage boy voice, faint and restrained"
+    },
+    {
+      "name": "小店女人",
+      "age": "middle-aged shop woman",
+      "appearance": "forty-something Chinese woman, curvy figure, long curled hair, heavy makeup, phoenix eyes, sharp sideways gaze",
+      "wardrobe": "green dress with a red sun-protection jacket",
+      "behavior": "impatient, calculating, loud, casually intimidating",
+      "voice": "slightly sharp middle-aged woman voice"
+    }
+  ],
+  "shots": [
+    {
+      "id": "tv_probe_shot_01",
+      "title": "雨巷旧店",
+      "duration_seconds": 2.4,
+      "location": "雨中破旧小巷外的小店门口",
+      "characters": [
+        "洛欢",
+        "谷雨"
+      ],
+      "action": "洛欢和谷雨背着书包从湿漉漉的小巷走到一间破旧小店门口，门内暖光和冰柜冷光混在一起，两个女生停顿一下再踏进门槛。",
+      "dialogue": "走走走，我们去问问路。",
+      "camera": "Medium-wide horizontal TV drama establishing shot from inside the shop looking toward the rainy doorway; slow push as the two girls enter, wet pavement reflections visible.",
+      "mood": "迷路后的焦急被小店暖光暂时接住，雨声压低情绪。",
+      "continuity": "雨还在下，两人刚从复杂小巷迷路过来，还没有注意到江知寒。",
+      "prompt": "Live-action Chinese youth TV drama still turned into video. Interior of a cramped old street shop looking out to a rainy narrow alley; wet pavement shines outside the doorway. Two teenage Chinese schoolgirls with backpacks enter from the rain, one cautious, one pulling her friend forward. Freezer cabinet and shelves frame the foreground, cheap ice cream wrappers and plastic bags visible, warm amber bulb mixed with cool rainy daylight. Premium episodic drama cinematography, realistic actors, no comic style.",
+      "negative_prompt": "livestream, streamer, ring light, phone tripod, anime, manga, cartoon, illustration, flat vector, storyboard, title card, readable text, subtitles in image, extra crowd, unrelated adults, fantasy, ancient costume, plastic CG render, low quality",
+      "speaker": "谷雨",
+      "time_of_day": "rainy late afternoon"
+    },
+    {
+      "id": "tv_probe_shot_02",
+      "title": "扫码时的抬头",
+      "duration_seconds": 2.5,
+      "location": "小店冰柜前",
+      "characters": [
+        "洛欢",
+        "江知寒"
+      ],
+      "action": "洛欢站在冰柜边低头扫码付款，指尖停在密码界面；画面右侧的冰柜后，一个高瘦少年刚走进来，白衬衫和冷白皮肤被冰柜光照亮。",
+      "dialogue": "没。",
+      "camera": "Over-shoulder medium shot from behind 洛欢, focus racks from her phone hand and ice cream bag to 江知寒 entering beside the freezer.",
+      "mood": "日常动作突然变成心跳停顿的一瞬。",
+      "continuity": "小店女人画外问他父亲回来了没，江知寒只低声回答一个字。",
+      "prompt": "Photorealistic Chinese TV drama shot. Over-the-shoulder view from behind a teenage schoolgirl paying by phone at a freezer counter; her hand and small ice cream bag are foreground details. In the midground a tall slim teenage Chinese schoolboy in a simple white shirt steps in beside the freezer, slightly long black hair shadowing his eyes, pale face, high nose bridge, quiet expression. Cramped old shop shelves, freezer glow, faint smoke haze, rain-damp doorway behind them. Real camera optics, shallow focus rack, restrained performance.",
+      "negative_prompt": "livestream, streamer, ring light, phone tripod, anime, manga, cartoon, illustration, flat vector, storyboard, title card, readable text, subtitles in image, extra people, duplicate boy, adult man, shopkeeper visible, fantasy, ancient costume, plastic CG render, low quality",
+      "speaker": "江知寒",
+      "time_of_day": "rainy late afternoon"
+    },
+    {
+      "id": "tv_probe_shot_03",
+      "title": "江知寒揭面",
+      "duration_seconds": 2.6,
+      "location": "小店冰柜旁",
+      "characters": [
+        "江知寒"
+      ],
+      "action": "江知寒低垂长睫，轻轻点头，伸手关上冰柜门；镜头捕捉他微长黑发、挺直鼻梁、白衬衫敞开的领口和苍白修长的手指。",
+      "dialogue": "",
+      "camera": "Restrained medium close-up, 50mm lens, slow subtle push-in from his hand closing the freezer to his face half-hidden by hair.",
+      "mood": "安静、冷淡、让人忍不住多看一眼。",
+      "continuity": "洛欢付款后示意给他看，他没有多说，只点头关冰柜。",
+      "prompt": "Premium live-action Chinese youth TV drama reveal shot. Exactly one visible tall slim teenage Chinese schoolboy beside an old shop freezer, white shirt with a few collar buttons open, dark school trousers, pale neck, long black hair falling near his eyes, high nose bridge, lowered lashes. He quietly closes the freezer door with pale slender fingers; cool freezer light outlines his hand and face, warm shop bulb behind him, rain haze at doorway. Elegant restrained performance, cinematic shallow depth of field, realistic skin texture, no stylization.",
+      "negative_prompt": "livestream, streamer, ring light, phone tripod, anime, manga, cartoon, illustration, flat vector, storyboard, title card, readable text, subtitles in image, extra people, second person, woman visible, duplicate face, mask, glasses, fantasy, ancient costume, plastic CG render, low quality",
+      "speaker": "",
+      "time_of_day": "rainy late afternoon"
+    }
+  ]
+}

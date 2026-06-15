@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "slug": "faloo_979575_ch1_3",
+    "title": "有病吧？刚分手，校花就打来电话 - 前三章电视剧改编",
+    "source_url": "https://wap.faloo.com/new_979575_1.html",
+    "adaptation_note": "Original, non-verbatim screen narration and shot design based on publicly visible chapter titles and plot beats from the first three web pages."
+  },
+  "characters": {
+    "chen_jinfeng": "Chen Jinfeng: handsome 21-year-old Chinese university student, clean short black hair, white T-shirt under a light gray hoodie or casual campus jacket, dark trousers, backpack, expressive but grounded, shocked and responsible rather than cartoonish.",
+    "zheng_xiaowei": "Zheng Xiaowei: elegant Chinese university dance major, tall and slim, stylish light coat over dance-practice clothes, composed face, distant expression, polished campus belle aura.",
+    "fu_jiaer": "Fu Jiaer: beautiful Chinese university campus belle and new mother, pale and exhausted after childbirth, long black hair loosely tied back, hospital gown, soft but stubborn eyes, fragile dignity.",
+    "doctor": "Obstetric doctor: middle-aged Chinese woman in white coat and surgical cap, brisk and stern but professional, used to hospital urgency.",
+    "nurse": "Maternity nurse: young Chinese woman in pale blue nurse uniform and cap, quick precise movements, warm practical expression.",
+    "haozi": "Haozi: Chen Jinfeng's male college friend, casual hoodie, rounder friendly face, expressive eyes, comic disbelief but loyal energy.",
+    "babies": "Newborn twins: one boy and one girl, tiny sleeping newborns wrapped in clean hospital swaddles, delicate red newborn faces, shown respectfully and safely."
+  },
+  "shots": [
+    {
+      "id": "c1s01",
+      "title": "campus_breakup_wide",
+      "subtitle": "A大傍晚，郑晓薇把分手说得很平静。",
+      "still": "A cinematic establishing shot on a modern Chinese university campus at dusk, outside a dance building after light rain. Zheng Xiaowei stands one step away from Chen Jinfeng, her posture already turned to leave; Chen holds his backpack strap, stunned but quiet. Wet pavement, students passing in soft blur, muted breakup atmosphere.",
+      "motion": "The camera slowly pushes in from behind Chen Jinfeng's shoulder. Zheng Xiaowei keeps her distance and finishes the breakup calmly; Chen barely moves, only his hand tightening on the backpack strap.",
+      "cast": ["chen_jinfeng", "zheng_xiaowei"]
+    },
+    {
+      "id": "c1s02",
+      "title": "campus_breakup_close",
+      "subtitle": "陈瑾风没有追问太久，只把难堪咽了回去。",
+      "still": "Close medium shot of Chen Jinfeng alone on the same wet campus path, Zheng Xiaowei's figure receding out of focus in the background. His phone is dark in his hand, face controlled but wounded, late dusk campus lights beginning to glow.",
+      "motion": "Chen Jinfeng looks after Zheng Xiaowei for a beat, lowers his eyes to the silent phone, then exhales and turns away slowly.",
+      "cast": ["chen_jinfeng", "zheng_xiaowei"]
+    },
+    {
+      "id": "c1s03",
+      "title": "unexpected_call",
+      "subtitle": "刚转身，陌生号码就把他拉进另一场混乱。",
+      "still": "Chen Jinfeng at the edge of campus under a streetlamp, phone suddenly lighting in his hand without readable text. The wet road reflects campus lights, a bus stop and passing traffic beyond him, his expression shifting from numbness to confusion.",
+      "motion": "The phone vibrates in Chen's hand. He hesitates, answers, and the camera holds on his face as confusion replaces breakup numbness.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c1s04",
+      "title": "panic_on_phone",
+      "subtitle": "电话那头的声音虚弱慌乱，说孩子等他签字。",
+      "still": "Tight handheld-style close-up of Chen Jinfeng by the noisy campus road, phone pressed to his ear. Rain-damp hair, eyes widening, traffic bokeh behind him, the world suddenly unreal and urgent.",
+      "motion": "A faint ambulance-like sound crosses the background. Chen freezes, then straightens as the words on the phone land; the camera shakes subtly with his panic.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c1s05",
+      "title": "ride_to_hospital",
+      "subtitle": "第二通电话更急，他只好赶去清溪妇幼。",
+      "still": "Nightfall city transition shot, Chen Jinfeng in the back seat of a taxi rushing through wet Chinese city streets toward a maternity hospital district. Neon and streetlights streak across the window, his backpack on his knees, phone clenched in one hand.",
+      "motion": "The taxi moves through reflected city lights. Chen checks the phone, looks out at hospital signs ahead, and leans forward with gathering urgency.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c1s06",
+      "title": "hospital_arrival",
+      "subtitle": "医院走廊灯光惨白，护士已经在等人。",
+      "still": "Chen Jinfeng rushes into a busy Chinese maternity hospital lobby at night, fluorescent light, wet footprints on the floor, nurses moving quickly, families waiting with bags. A maternity nurse spots him from the corridor entrance.",
+      "motion": "Chen pushes through the lobby doors, catches his breath, and the nurse waves him sharply toward the obstetrics corridor.",
+      "cast": ["chen_jinfeng", "nurse"]
+    },
+    {
+      "id": "c1s07",
+      "title": "delivery_room_door",
+      "subtitle": "产房门口，他一边否认，一边被医生逼着确认身份。",
+      "still": "Outside a delivery room in the maternity ward, Chen Jinfeng stands beside a stern obstetric doctor and a nurse holding a clipboard. The red delivery-room light glows above the door with no readable text, families blur in the background.",
+      "motion": "The doctor questions him briskly, the nurse presents the clipboard, and Chen stammers while glancing toward the closed delivery room door.",
+      "cast": ["chen_jinfeng", "doctor", "nurse"]
+    },
+    {
+      "id": "c1s08",
+      "title": "signing_papers",
+      "subtitle": "他终于低头签下名字，门里的哭声快要压过心跳。",
+      "still": "Close shot of Chen Jinfeng signing hospital consent papers on a clipboard, no readable form text visible. The delivery-room door and white corridor lights frame him from behind, doctor's gloved hand pointing to the signature area.",
+      "motion": "Chen's pen hovers, then commits to the signature. Behind him the delivery-room light flickers slightly and the corridor sound drops into tense silence.",
+      "cast": ["chen_jinfeng", "doctor", "nurse"]
+    },
+    {
+      "id": "c2s01",
+      "title": "responsibility_turn",
+      "subtitle": "医生质疑他，他却忽然改口，把责任揽了下来。",
+      "still": "Continuation outside the delivery room, Chen Jinfeng facing the doctor under cold corridor light. His panic is still visible, but his shoulders square as he chooses to accept responsibility. The nurse watches, surprised.",
+      "motion": "The doctor leans in with a skeptical look. Chen swallows, steadies himself, and gives a small decisive nod.",
+      "cast": ["chen_jinfeng", "doctor", "nurse"]
+    },
+    {
+      "id": "c2s02",
+      "title": "unreal_system_moment",
+      "subtitle": "荒唐感像电流窜过，他却没时间慢慢消化。",
+      "still": "Stylized realistic shot in the hospital corridor: Chen Jinfeng sits alone for a second on a metal bench, backpack beside him, the fluorescent lights stretching into a faint unreal shimmer around him. No text, no holographic words, only subtle golden light suggesting a life-changing system-like reward.",
+      "motion": "Chen lowers his head into his hands; a soft pulse of warm light crosses his backpack and fades as hospital noise rushes back.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c2s03",
+      "title": "twins_first_seen",
+      "subtitle": "产房门开，两个小小的生命被推到他面前。",
+      "still": "The delivery room door opens. A maternity nurse pushes a small twin bassinet into the corridor, two newborn twins safely swaddled inside. Chen Jinfeng stands frozen, eyes wide, doctor and corridor lights behind him, emotional first sight.",
+      "motion": "The bassinet rolls slowly toward Chen. He takes one involuntary step closer, his shock softening into awe.",
+      "cast": ["chen_jinfeng", "nurse", "babies"]
+    },
+    {
+      "id": "c2s04",
+      "title": "supply_errand",
+      "subtitle": "护士交代用品，他从震惊里被现实拽了出来。",
+      "still": "Hospital corridor convenience counter at night, Chen Jinfeng buying maternity supplies and newborn items, practical hospital shelves, no readable packaging. He holds a list-like note without legible text, looking overwhelmed but focused.",
+      "motion": "Chen gathers supplies awkwardly, nearly drops a pack, then hugs everything to his chest and hurries back down the corridor.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c2s05",
+      "title": "calling_haozi",
+      "subtitle": "一个人忙不过来，他把兄弟耗子叫来了。",
+      "still": "Outside the hospital entrance under rainy night lights, Chen Jinfeng speaks into his phone while carrying supplies. Haozi is arriving in the distance, hurrying toward him with a confused loyal expression.",
+      "motion": "Chen waves one hand while balancing supplies. Haozi jogs in from the rainy entrance and slows when he sees Chen's serious face.",
+      "cast": ["chen_jinfeng", "haozi"]
+    },
+    {
+      "id": "c2s06",
+      "title": "haozi_reaction",
+      "subtitle": "听到校花和双胞胎，耗子的表情彻底失控。",
+      "still": "Hospital corridor two-shot, Chen Jinfeng quietly explains while Haozi stares at him in comic disbelief. A twin bassinet is visible safely behind glass or near the nurse station, hospital families in soft background.",
+      "motion": "Haozi points at Chen, then toward the bassinet, mouth opening in disbelief; Chen gives him a warning look to lower his voice.",
+      "cast": ["chen_jinfeng", "haozi", "babies"]
+    },
+    {
+      "id": "c2s07",
+      "title": "payment_window",
+      "subtitle": "缴费、用品、检查，一件件小事压成真正的父亲感。",
+      "still": "Chen Jinfeng at a hospital payment counter, wallet and phone in hand, hospital receipt papers with no readable text, fluorescent light, tired families waiting behind him. His expression has become practical and serious.",
+      "motion": "Chen steps forward, pays, collects papers, and tucks them carefully into his backpack as the camera follows his hands.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c2s08",
+      "title": "newborn_care",
+      "subtitle": "护士教他看孩子，他连呼吸都放轻了。",
+      "still": "Warm close shot in a maternity ward nursery corner, nurse demonstrating newborn care while Chen Jinfeng watches carefully. One swaddled newborn twin rests safely in a bassinet, tiny hand visible, gentle hospital light.",
+      "motion": "The nurse adjusts the swaddle. Chen leans in, nods seriously, and reaches out with one cautious finger near the baby's tiny hand.",
+      "cast": ["chen_jinfeng", "nurse", "babies"]
+    },
+    {
+      "id": "c3s01",
+      "title": "fu_jiaer_wakes",
+      "subtitle": "病房里，傅嘉儿醒来，脸色比灯光还白。",
+      "still": "Quiet maternity ward room late night. Fu Jiaer lies propped against pillows in a hospital gown, pale and exhausted, holding a warm cup. Chen Jinfeng stands near the bed, unsure how close he should be.",
+      "motion": "Fu Jiaer opens her eyes and steadies the cup with both hands. Chen takes a half step closer, then stops respectfully.",
+      "cast": ["chen_jinfeng", "fu_jiaer"]
+    },
+    {
+      "id": "c3s02",
+      "title": "her_choice",
+      "subtitle": "她低声解释，留下孩子不是一时冲动。",
+      "still": "Over-shoulder intimate ward shot from behind Chen Jinfeng, Fu Jiaer looking down at the cup while speaking quietly. The room is dim, twin bassinets softly blurred nearby, her face shows exhaustion and stubborn resolve.",
+      "motion": "Fu Jiaer speaks with difficulty, fingers tightening around the cup. Chen listens without interrupting, the camera slowly shifting from her hands to his face.",
+      "cast": ["chen_jinfeng", "fu_jiaer", "babies"]
+    },
+    {
+      "id": "c3s03",
+      "title": "chen_accepts",
+      "subtitle": "陈瑾风看着孩子，决定不把责任推回给她。",
+      "still": "Chen Jinfeng stands beside the twin bassinets in the ward, looking down at the sleeping newborns. Fu Jiaer watches him from the bed, guarded and tired. Soft night-lamp light replaces the earlier cold corridor light.",
+      "motion": "Chen looks from the babies to Fu Jiaer and gives a quiet, firm answer. Fu Jiaer's guarded expression loosens slightly.",
+      "cast": ["chen_jinfeng", "fu_jiaer", "babies"]
+    },
+    {
+      "id": "c3s04",
+      "title": "haozi_meets_her",
+      "subtitle": "耗子进门后，差点把震惊写在脸上。",
+      "still": "Maternity ward doorway comedic beat. Haozi steps in with supplies, sees Fu Jiaer clearly for the first time, and freezes awkwardly. Chen Jinfeng turns with a warning glare, Fu Jiaer is tired but mildly amused.",
+      "motion": "Haozi raises one hand in a clumsy greeting, catches Chen's warning look, and lowers his voice immediately.",
+      "cast": ["chen_jinfeng", "fu_jiaer", "haozi"]
+    },
+    {
+      "id": "c3s05",
+      "title": "calling_mother",
+      "subtitle": "排队缴费时，他犹豫再三还是拨给了母亲。",
+      "still": "Hospital stairwell landing, Chen Jinfeng alone under a greenish fluorescent lamp, phone to his ear, one hand braced on the railing. The busy ward noise is muffled behind a closed door.",
+      "motion": "Chen starts to speak, stops, then forces himself to continue. His reflection trembles faintly in the stairwell window.",
+      "cast": ["chen_jinfeng"]
+    },
+    {
+      "id": "c3s06",
+      "title": "twins_checkup",
+      "subtitle": "检查室外，所有人都忍不住围着龙凤胎多看两眼。",
+      "still": "Hospital newborn checkup area, one single transparent twin bassinet containing exactly two newborn babies total, one boy and one girl, no other newborns and no second bassinet. A nurse rolls the single bassinet while Chen Jinfeng follows close beside it. Nearby families glance over with warm curiosity, clean medical environment, hopeful tone.",
+      "motion": "The single bassinet with exactly two newborns moves down the corridor. Chen walks beside it like a new guard, answering questions with awkward pride. Do not create extra babies or a second bassinet.",
+      "cast": ["chen_jinfeng", "nurse", "babies"]
+    },
+    {
+      "id": "c3s07",
+      "title": "learning_to_hold",
+      "subtitle": "他第一次抱起孩子，动作笨拙得近乎虔诚。",
+      "still": "Warm ward close shot, Chen Jinfeng carefully holding one swaddled newborn with guidance from the nurse; Fu Jiaer watches from the bed, exhausted but quietly moved. Haozi stands in the background holding supplies, suddenly serious.",
+      "motion": "The nurse adjusts Chen's arm position. Chen freezes, then relaxes as the baby settles, and Fu Jiaer lets out a faint relieved breath.",
+      "cast": ["chen_jinfeng", "fu_jiaer", "nurse", "haozi", "babies"]
+    },
+    {
+      "id": "c3s08",
+      "title": "new_family_threshold",
+      "subtitle": "这一夜，他和傅嘉儿都站在了新生活门口。",
+      "still": "Final tableau in the maternity ward at dawn. Pale morning light through hospital curtains, Fu Jiaer resting in bed, Chen Jinfeng seated beside the twin bassinets, awake and watchful. The room feels quiet after chaos, like the start of an unexpected family.",
+      "motion": "Dawn light grows slightly brighter. Chen looks from Fu Jiaer to the twins, pulls the blanket gently over one bassinet, and stays seated as the shot fades.",
+      "cast": ["chen_jinfeng", "fu_jiaer", "babies"]
+    }
+  ]
+}
