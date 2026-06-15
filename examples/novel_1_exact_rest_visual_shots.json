@@ -1,0 +1,1160 @@
+{
+  "meta": {
+    "slug": "novel_1_exact_rest",
+    "title": "第1章后续 - 原文音频对齐短剧镜头",
+    "source_text": "examples/1.txt",
+    "audio_timeline": "runs/novel_1_exact_v1/exact_text_audio/novel_1_exact_audio_timeline.json",
+    "audio_start": 121.056,
+    "audio_end": 1624.152,
+    "opening_run_dir": "runs/novel_1_exact_opening_japanese_v1",
+    "note": "Continuation after the existing 24-shot opening. Each shot follows one exact-text narration segment and is later padded to the narration duration during final assembly."
+  },
+  "characters": {
+    "luxuan": "Lu Xuan: 18-year-old Chinese freshman at Yanjing University, short black hair, white shirt under a dark casual jacket; after system enhancement he is strikingly handsome, confident, bright clear eyes, controlled anger beneath a calm smile.",
+    "zhang_yining": "Zhang Yining: 18-year-old Chinese university freshman and class beauty, pink long hair with soft waves, white camisole-style top under a light cardigan and pink-white pleated skirt, sweet public smile that cracks into fear when threatened.",
+    "advisor": "Liu Hanyan: elegant female university counselor in her early thirties, neat suit, microphone in hand, professional and composed on the lecture hall podium.",
+    "students": "Chinese university freshmen in a large lecture hall, youthful faces, casual campus clothes, notebooks and phones, background only.",
+    "friend": "Zhang Yining's short-haired female classmate, cheerful gossiping freshman, casual campus clothes, background support role.",
+    "father_shadow": "A symbolic official father figure in memory/evidence imagery, middle-aged Chinese man in formal shirt, shown only as blurred silhouette or document photo impression, never as a readable ID.",
+    "officials": "Blurred admissions office staff and investigators in symbolic evidence montage, background silhouettes only, no readable documents."
+  },
+  "shots": [
+    {
+      "id": "r007",
+      "title": "system_gift_package",
+      "subtitle": "原文音频 121.1-145.6 秒",
+      "still": "Lu Xuan sits in the Yanjing University lecture hall with a cold black phone interface reflected in his eyes; abstract system gift icons and reward glow are suggested as translucent shapes with no readable text, classmates blurred around him.",
+      "motion": "The phone glow pulses, Lu Xuan's eyes sharpen as the invisible system gift package opens, subtle light passing across his face and hands.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 121.056,
+      "audio_end": 145.608,
+      "audio_duration": 24.552,
+      "source_text": "他在心里默念，声音都带着一丝不易察觉的嘶哑。\n【新手大礼包开启成功！】\n【恭喜宿主获得：肌霸大麻花一根、顶级美颜针一根、黑料兑换券×2！】\n一连串的提示音让陆轩目不暇接。\n顶级美颜针，顾名思义，应该是改善颜值的，小说里常见的套路，他懂。"
+    },
+    {
+      "id": "r008",
+      "title": "system_gift_package",
+      "subtitle": "原文音频 145.7-170.3 秒",
+      "still": "Lu Xuan sits in the Yanjing University lecture hall with a cold black phone interface reflected in his eyes; abstract system gift icons and reward glow are suggested as translucent shapes with no readable text, classmates blurred around him.",
+      "motion": "The phone glow pulses, Lu Xuan's eyes sharpen as the invisible system gift package opens, subtle light passing across his face and hands.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 145.728,
+      "audio_end": 170.328,
+      "audio_duration": 24.6,
+      "source_text": "黑料兑换券，大概是能直接换取某些黑料？这个也不难猜到。\n可……肌霸大麻花？这名字怎么听着这么不正经？\n听起来像是什么奇怪的零食，但这可是系统出品，总不能真是吃的吧？\n管他呢！先用了再说！\n“系统，使用肌霸大麻花！使用顶级美颜针！”"
+    },
+    {
+      "id": "r009",
+      "title": "transformation_reflection",
+      "subtitle": "原文音频 170.4-196.8 秒",
+      "still": "Close cinematic shot of Lu Xuan in the lecture hall as warm energy seems to pass through his body and face; his posture becomes stronger and more confident, a rain-gray window reflection shows his improved appearance without readable text.",
+      "motion": "A soft warm ripple moves over Lu Xuan's hands and face, his fingers clench once, then he studies his reflection with controlled amazement.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 170.448,
+      "audio_end": 196.824,
+      "audio_duration": 26.376,
+      "source_text": "陆轩迫不及待地在心中下达指令。\n指令刚落，一股难以言喻的暖流瞬间从丹田处升起，如同投入平静湖面的石子，荡漾开层层涟漪，迅速扩散至四肢百骸。\n紧接着，又有一股温和的热量集中在他的脸部，像是被无数双温暖的小手轻轻抚摸、揉捏。\n这种感觉……很奇妙。"
+    },
+    {
+      "id": "r010",
+      "title": "transformation_reflection",
+      "subtitle": "原文音频 196.9-220.6 秒",
+      "still": "Close cinematic shot of Lu Xuan in the lecture hall as warm energy seems to pass through his body and face; his posture becomes stronger and more confident, a rain-gray window reflection shows his improved appearance without readable text.",
+      "motion": "A soft warm ripple moves over Lu Xuan's hands and face, his fingers clench once, then he studies his reflection with controlled amazement.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 196.944,
+      "audio_end": 220.608,
+      "audio_duration": 23.664,
+      "source_text": "他下意识地握了握拳，原本有些虚浮无力的身体，此刻却充满了爆炸性的力量感，仿佛每一块肌肉都被重新锻造、压缩、充满了韧性与活力。\n他甚至能清晰地感觉到衬衫下的肌肉线条变得更加流畅、紧实。\n再看向旁边窗户玻璃上模糊的倒影，陆轩愣住了。"
+    },
+    {
+      "id": "r011",
+      "title": "revenge_memory",
+      "subtitle": "原文音频 220.7-242.3 秒",
+      "still": "Lu Xuan in tight close-up at his desk, now handsome and composed, eyes burning with a private revenge vow; ghosted memories of online abuse and rooftop despair are abstract shadows around him, no gore.",
+      "motion": "The classroom dims around him as painful memory shadows gather and then recede, leaving his expression colder and more determined.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 220.728,
+      "audio_end": 242.256,
+      "audio_duration": 21.528,
+      "source_text": "那还是自己吗？\n原本因为长期熬夜和抑郁显得有些黯淡的皮肤，此刻竟变得白皙细腻，隐隐透着健康的光泽。\n五官轮廓似乎也更加深邃立体，尤其是那双眼睛，扫除了过去的阴霾，变得清澈明亮，顾盼间竟有种说不出的神采。"
+    },
+    {
+      "id": "r012",
+      "title": "revenge_memory",
+      "subtitle": "原文音频 242.4-265.8 秒",
+      "still": "Lu Xuan in tight close-up at his desk, now handsome and composed, eyes burning with a private revenge vow; ghosted memories of online abuse and rooftop despair are abstract shadows around him, no gore.",
+      "motion": "The classroom dims around him as painful memory shadows gather and then recede, leaving his expression colder and more determined.",
+      "cast": [
+        "luxuan"
+      ],
+      "audio_start": 242.376,
+      "audio_end": 265.752,
+      "audio_duration": 23.376,
+      "source_text": "整个人仿佛脱胎换骨，从一个略带颓气的普通少年，蜕变成了一个阳光帅气、充满活力的校草级人物。\n就在这时，一个只有他能看到的半透明面板浮现在眼前。\n【宿主：陆轩】\n【颜值：75 → 96（魅力非凡）】\n【体质：44→ 80（超越常人）】"
+    },
+    {
+      "id": "r013",
+      "title": "past_forum_nightmare",
+      "subtitle": "原文音频 265.9-286.1 秒",
+      "still": "Symbolic flashback montage of a university corridor near ambiguous restroom doors, a smartphone camera angle, blurred social media screens without readable text, and Lu Xuan isolated under harsh campus lighting.",
+      "motion": "The image drifts through the accusation memory: phone camera, corridor, online rumor glow, Lu Xuan alone as students turn away in soft blur.",
+      "cast": [
+        "luxuan",
+        "students"
+      ],
+      "audio_start": 265.872,
+      "audio_end": 286.104,
+      "audio_duration": 20.232,
+      "source_text": "【背包：黑料兑换券×2】\n颜值直接飙升到96！体质更是翻了接近一倍，达到了惊人的80！\n陆轩深吸一口气，压下心中的狂喜。\n感受着体内涌动的力量和外貌带来的自信，他眼底深处燃起了复仇的火焰。"
+    },
+    {
+      "id": "r014",
+      "title": "past_forum_nightmare",
+      "subtitle": "原文音频 286.2-305.7 秒",
+      "still": "Symbolic flashback montage of a university corridor near ambiguous restroom doors, a smartphone camera angle, blurred social media screens without readable text, and Lu Xuan isolated under harsh campus lighting.",
+      "motion": "The image drifts through the accusation memory: phone camera, corridor, online rumor glow, Lu Xuan alone as students turn away in soft blur.",
+      "cast": [
+        "luxuan",
+        "students"
+      ],
+      "audio_start": 286.224,
+      "audio_end": 305.736,
+      "audio_duration": 19.512,
+      "source_text": "老天爷给了他重来一次的机会，还附赠了这么强大的系统，如果这样还不能让那些曾经践踏他尊严、毁掉他人生的人付出代价，那他真是白白重生，也对不起上一世那纵身一跃的决绝！\n上一世的画面再次浮现脑海。"
+    },
+    {
+      "id": "r015",
+      "title": "past_forum_nightmare",
+      "subtitle": "原文音频 305.9-331.5 秒",
+      "still": "Symbolic flashback montage of a university corridor near ambiguous restroom doors, a smartphone camera angle, blurred social media screens without readable text, and Lu Xuan isolated under harsh campus lighting.",
+      "motion": "The image drifts through the accusation memory: phone camera, corridor, online rumor glow, Lu Xuan alone as students turn away in soft blur.",
+      "cast": [
+        "luxuan",
+        "students"
+      ],
+      "audio_start": 305.856,
+      "audio_end": 331.464,
+      "audio_duration": 25.608,
+      "source_text": "就是在这个阶梯教室，开学没多久，班花张依甯，那个外表清纯、内心歹毒的女人，诬陷他偷看女厕所，还精心拍下了角度刁钻的照片。\n那时的他，刚从县城来到大城市，对新环境充满好奇和一丝胆怯。\n教学楼结构复杂，那层楼的卫生间偏偏还没挂上男女标识牌。"
+    },
+    {
+      "id": "r016",
+      "title": "classroom_target",
+      "subtitle": "原文音频 331.6-356.8 秒",
+      "still": "Back in the large tiered lecture hall, Lu Xuan looks toward Zhang Yining near the front row by the window; her pink hair and sweet smile stand out while the counselor speaks at the podium.",
+      "motion": "Camera slowly shifts from Lu Xuan's cold gaze to Zhang Yining laughing with her classmate, the lecture hall noise continuing around them.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "advisor",
+        "students"
+      ],
+      "audio_start": 331.584,
+      "audio_end": 356.76,
+      "audio_duration": 25.176,
+      "source_text": "他只是因为内急，想确认一下哪个是男厕，稍微探头看了一眼空无一人的洗手台区域。\n就这么一个无心的动作，被张依甯用手机记录下来，添油加醋地发到了校园论坛。\n标题耸人听闻——《震惊！大一新生竟在女厕做出这种事！有图有真相！》\n然后，事情就失控了。"
+    },
+    {
+      "id": "r017",
+      "title": "classroom_target",
+      "subtitle": "原文音频 356.9-375.7 秒",
+      "still": "Back in the large tiered lecture hall, Lu Xuan looks toward Zhang Yining near the front row by the window; her pink hair and sweet smile stand out while the counselor speaks at the podium.",
+      "motion": "Camera slowly shifts from Lu Xuan's cold gaze to Zhang Yining laughing with her classmate, the lecture hall noise continuing around them.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "advisor",
+        "students"
+      ],
+      "audio_start": 356.88,
+      "audio_end": 375.744,
+      "audio_duration": 18.864,
+      "source_text": "帖子被疯狂转发，很快蔓延到校外，抖音、微博……各种社交平台。\n“高校偷窥男”的标签像烙印一样刻在了他的名字上。\n随之而来的是无尽的噩梦。\n相恋的女友提出了分手，理由是“无法承受异样的眼光”。"
+    },
+    {
+      "id": "r018",
+      "title": "classroom_target",
+      "subtitle": "原文音频 375.9-399.7 秒",
+      "still": "Back in the large tiered lecture hall, Lu Xuan looks toward Zhang Yining near the front row by the window; her pink hair and sweet smile stand out while the counselor speaks at the podium.",
+      "motion": "Camera slowly shifts from Lu Xuan's cold gaze to Zhang Yining laughing with her classmate, the lecture hall noise continuing around them.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "advisor",
+        "students"
+      ],
+      "audio_start": 375.864,
+      "audio_end": 399.696,
+      "audio_duration": 23.832,
+      "source_text": "远在老家的父母，被亲戚邻居在背后指指点点，说他们教出了一个“变态”。\n他在大学里被孤立、被歧视，走到哪里都有人窃窃私语，投来鄙夷或猎奇的目光。\n整整四年，如同活在地狱。\n毕业后，没有任何一家像样的公司愿意录用他，简历石沉大海。"
+    },
+    {
+      "id": "r019",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 399.8-419.0 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 399.816,
+      "audio_end": 418.992,
+      "audio_duration": 19.176,
+      "source_text": "他尝试做点小生意糊口，却总有“正义”的路人认出他，拍下视频上传网络，骂他是“死不悔改的偷窥狂”。\n解释？他解释过无数次，但谁信呢？在“有图有真相”的视频面前，他的辩白显得那么苍白无力。"
+    },
+    {
+      "id": "r020",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 419.1-441.5 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 419.112,
+      "audio_end": 441.528,
+      "audio_duration": 22.416,
+      "source_text": "最终，在无尽的绝望和抑郁折磨下，他选择了结束这憋屈的一生。\n想到这里，陆轩的眼神变得冰冷锐利。\n他缓缓转动目光，在教室里搜索着。\n很快，他就在前排靠窗的位置，看到了那个熟悉的身影，一头惹眼的粉色长发，正是张依甯！"
+    },
+    {
+      "id": "r021",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 441.6-465.6 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 441.648,
+      "audio_end": 465.648,
+      "audio_duration": 24.0,
+      "source_text": "上身白色小吊带背心，下身一件粉白色百褶裙。\n刚一开学就被班级评为班花，更是跟系花有一拼。\n此刻，她正侧着身子，和旁边的女生交头接耳，脸上带着甜美的笑容，似乎在分享什么有趣的八卦，完全不知道自己已经成了别人复仇名单上的头号目标。"
+    },
+    {
+      "id": "r022",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 465.8-483.6 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 465.768,
+      "audio_end": 483.552,
+      "audio_duration": 17.784,
+      "source_text": "讲台上，穿着得体套装、气质干练的教导员柳含烟，正拿着话筒，讲解着新生报到的后续流程和注意事项，声音透过扩音器传遍整个教室。\n陆轩不动声色地低下头，掏出了口袋里的手机。"
+    },
+    {
+      "id": "r023",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 483.7-505.6 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 483.672,
+      "audio_end": 505.632,
+      "audio_duration": 21.96,
+      "source_text": "屏幕亮起，果然，在众多APP图标中，多了一个设计简洁、黑底白字的图标，只有一个大大的“黑”字。\n这就是黑料APP吗？\n他深吸一口气，指尖微动，点开了那个APP。\n界面极其简单，只有一个类似相机快门的圆形按钮，以及一个相册的图标。"
+    },
+    {
+      "id": "r024",
+      "title": "secret_phone_app",
+      "subtitle": "原文音频 505.8-528.1 秒",
+      "still": "Over-shoulder shot of Lu Xuan discreetly opening a black minimalist camera-like app on his phone under the lecture desk; Zhang Yining remains in the distance as the chosen target, no readable interface text.",
+      "motion": "Lu Xuan raises the phone as if casually checking it, aligns Zhang Yining in frame, and taps the virtual shutter with controlled calm.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "students"
+      ],
+      "audio_start": 505.752,
+      "audio_end": 528.144,
+      "audio_duration": 22.392,
+      "source_text": "第一次使用系统，该选谁来做这个“实验”目标呢？\n他的目光在讲台上的柳含烟和前排的张依甯之间逡巡了一下。\n陆轩的视线最终定格在了那抹粉色上。\n作为始作俑者。\n张依甯，是你亲手把我推入深渊，那么我的复仇，自然也要从你开始！"
+    },
+    {
+      "id": "r025",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 528.3-551.6 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 528.264,
+      "audio_end": 551.592,
+      "audio_duration": 23.328,
+      "source_text": "他调整了一下坐姿，悄悄举起手机，将镜头看似随意地滑过人群，最终精准地对准了张依甯的方向。\n必须先拿你开刀！让你也尝尝身败名裂的滋味！\n手指在屏幕上轻轻一点。\n“咔嚓”一声轻微的虚拟快门音响起（只有他自己能听见）。\n【拍照成功！】"
+    },
+    {
+      "id": "r026",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 551.7-576.8 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 551.712,
+      "audio_end": 576.816,
+      "audio_duration": 25.104,
+      "source_text": "照片定格，正好是张依甯侧着脸和同伴说笑的画面，笑容依旧甜美，但在陆轩眼中，却充满了虚伪和恶毒。\n【正在分析目标人物信息……】\n【黑料生成中……】\n来了！陆轩的心跳微微加速，他很期待，系统会给他一份怎样的大礼。\n第2章 班花你好，我有你的黑料"
+    },
+    {
+      "id": "r027",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 576.9-601.8 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 576.936,
+      "audio_end": 601.776,
+      "audio_duration": 24.84,
+      "source_text": "紧接着，那半透明的面板上，关于张依甯的信息刷新了出来。\n[姓名：张依甯]\n[颜值：90]\n[掌控值：0]\n[三围：82/62/90]\n[身高：165cm]\n[体重：54KG]\n陆轩的目光快速扫过这些基础数据，心头毫无波澜。"
+    },
+    {
+      "id": "r028",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 601.9-624.9 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 601.896,
+      "audio_end": 624.912,
+      "audio_duration": 23.016,
+      "source_text": "再美的皮囊，也掩盖不了内里的肮脏。\n他的注意力完全集中在接下来的关键信息上。\n【黑料生成完毕】\n屏幕下方跳出两个兑换选项：\n【2000元兑换】 【黑料兑换券×1兑换】\n价值两千块的黑料？或者用一张兑换券？陆轩微微挑眉。"
+    },
+    {
+      "id": "r029",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 625.0-649.4 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 625.032,
+      "audio_end": 649.392,
+      "audio_duration": 24.36,
+      "source_text": "重生回来，他兜里比脸还干净，别说两千，两百块都够呛。\n“使用黑料兑换券。”陆轩在心中默念。\n几乎是瞬间，一张兑换券的图标从背包栏消失，取而代之的是一份标记着“黑料”字样的PPT文件图标生成在系统界面中。\n他意念微动，点开了那份PPT。"
+    },
+    {
+      "id": "r030",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 649.5-660.4 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 649.512,
+      "audio_end": 660.384,
+      "audio_duration": 10.872,
+      "source_text": "【黑料详情：高考成绩伪造。】\n【具体描述：目标人物张依甯，实际高考分数低于燕京大学录取分数线五十分整。"
+    },
+    {
+      "id": "r031",
+      "title": "evidence_chain",
+      "subtitle": "原文音频 660.5-683.9 秒",
+      "still": "Stylized evidence montage from Lu Xuan's phone: blurred exam score sheet, bank transfer shapes, call record blocks, admissions office silhouettes, and Zhang Yining's pink-haired portrait implied, with no readable text or numbers.",
+      "motion": "Evidence panels slide one by one across the dark phone glow; Lu Xuan's mouth forms a cold satisfied smile as the conspiracy becomes clear.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 660.504,
+      "audio_end": 683.904,
+      "audio_duration": 23.4,
+      "source_text": "其父张建国（某市教育局副处级干部），通过同学关系联系到时任燕京大学招生办副主任李某某，并利用职务之便，通过技术手段修改了张依甯的高考成绩电子档案与纸质档案备份，使其达到录取标准。】\nPPT足足有十几页，后面附带了详细的证据链条。"
+    },
+    {
+      "id": "r032",
+      "title": "lecture_hall_dismissal",
+      "subtitle": "原文音频 684.0-708.2 秒",
+      "still": "The lecture hall after class erupts into movement: students pack books, chairs scrape, the counselor lowers her microphone, and Lu Xuan calmly stands while watching Zhang Yining gather her bag.",
+      "motion": "Students stream toward the exits while Lu Xuan waits a beat, straightens his collar, then starts walking toward Zhang Yining.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students",
+        "advisor"
+      ],
+      "audio_start": 684.024,
+      "audio_end": 708.216,
+      "audio_duration": 24.192,
+      "source_text": "包括但不限于几次关键时间点的通话记录摘要（虽然没有录音，但有时间和时长标注），几笔可疑的大额银行转账流水截图（收款方账户被部分隐匿，但指向性明显），甚至还有一张修改前原始成绩单的模糊照片扫描件，以及一份伪造档案时内部操作流程的文字描述，细节"
+    },
+    {
+      "id": "r033",
+      "title": "lecture_hall_dismissal",
+      "subtitle": "原文音频 708.3-734.3 秒",
+      "still": "The lecture hall after class erupts into movement: students pack books, chairs scrape, the counselor lowers her microphone, and Lu Xuan calmly stands while watching Zhang Yining gather her bag.",
+      "motion": "Students stream toward the exits while Lu Xuan waits a beat, straightens his collar, then starts walking toward Zhang Yining.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students",
+        "advisor"
+      ],
+      "audio_start": 708.336,
+      "audio_end": 734.256,
+      "audio_duration": 25.92,
+      "source_text": "详实得令人心惊！\n陆轩的嘴角控制不住地向上扬起，勾勒出一抹冰冷的弧度。\n好家伙！这系统果然给力！高考舞弊！这可是能毁掉一个人前途，甚至牵连一串人的重磅炸弹！\n一旦曝光，别说张依甯的大学梦彻底破碎，她那个当官的爹，还有那个招生办的李某某。"
+    },
+    {
+      "id": "r034",
+      "title": "lecture_hall_dismissal",
+      "subtitle": "原文音频 734.4-756.8 秒",
+      "still": "The lecture hall after class erupts into movement: students pack books, chairs scrape, the counselor lowers her microphone, and Lu Xuan calmly stands while watching Zhang Yining gather her bag.",
+      "motion": "Students stream toward the exits while Lu Xuan waits a beat, straightens his collar, then starts walking toward Zhang Yining.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students",
+        "advisor"
+      ],
+      "audio_start": 734.376,
+      "audio_end": 756.84,
+      "audio_duration": 22.464,
+      "source_text": "有一个算一个，都得跟着完蛋！燕京大学的名誉也会因此受损，绝对会严肃处理。\n“呵呵……”陆轩低声笑了出来，声音里带着一种压抑许久的快意。\n张依甯啊张依甯，你处心积虑地想让我身败名裂，却没想到自己屁股底下藏着这么大一个雷吧？"
+    },
+    {
+      "id": "r035",
+      "title": "lecture_hall_dismissal",
+      "subtitle": "原文音频 757.0-779.2 秒",
+      "still": "The lecture hall after class erupts into movement: students pack books, chairs scrape, the counselor lowers her microphone, and Lu Xuan calmly stands while watching Zhang Yining gather her bag.",
+      "motion": "Students stream toward the exits while Lu Xuan waits a beat, straightens his collar, then starts walking toward Zhang Yining.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students",
+        "advisor"
+      ],
+      "audio_start": 756.96,
+      "audio_end": 779.208,
+      "audio_duration": 22.248,
+      "source_text": "他并没有立刻就想把这份黑料公之于众。\n直接曝光，固然能让她瞬间跌入谷底，但那太便宜她了。\n上一世她带给自己的痛苦，是日复一日、年复一年的折磨。\n那么这一世，他也要让她好好尝尝那种惶惶不可终日、时刻担心秘密败露的滋味。"
+    },
+    {
+      "id": "r036",
+      "title": "campus_approach",
+      "subtitle": "原文音频 779.3-803.3 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 779.328,
+      "audio_end": 803.328,
+      "audio_duration": 24.0,
+      "source_text": "这份黑料，就是悬在她头顶的达摩克利斯之剑！\n他要先拿捏住她，让她为自己所用，让她也体会一下被人掌控命运的无力感。\n等玩腻了，或者时机成熟了，再一脚把她踹进深渊！\n“什么才是真正的变态？”陆轩看着张依甯那头粉色长发晃动的背影，眼神幽暗。"
+    },
+    {
+      "id": "r037",
+      "title": "campus_approach",
+      "subtitle": "原文音频 803.4-810.5 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 803.448,
+      "audio_end": 810.528,
+      "audio_duration": 7.08,
+      "source_text": "他的目光，如同经验丰富的猎手锁定了自己的猎物，充满了掌控一切的自信。"
+    },
+    {
+      "id": "r038",
+      "title": "campus_approach",
+      "subtitle": "原文音频 810.6-834.5 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 810.648,
+      "audio_end": 834.48,
+      "audio_duration": 23.832,
+      "source_text": "就在这时，讲台上的教导员柳含烟放下了话筒，清脆的声音响起：“好了同学们，今天的内容就到这里。大家注意一下刚才提到的几点，尤其是安全问题。下课后按时回宿舍，不要在外面逗留太晚。有什么不清楚的，可以随时来办公室找我，或者联系你们的辅导员。”"
+    },
+    {
+      "id": "r039",
+      "title": "campus_approach",
+      "subtitle": "原文音频 834.6-858.2 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 834.6,
+      "audio_end": 858.24,
+      "audio_duration": 23.64,
+      "source_text": "话音刚落，原本安静的阶梯教室瞬间嘈杂起来。\n椅子被拉动的声音，同学们收拾书本的窸窣声，三三两两的交谈声，汇成一片散场的喧嚣。\n大部分学生都站起身，开始朝着门口涌去。\n陆轩却不急，他慢悠悠地站起来，目光始终锁定着前排的张依甯。"
+    },
+    {
+      "id": "r040",
+      "title": "campus_approach",
+      "subtitle": "原文音频 858.4-883.3 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 858.36,
+      "audio_end": 883.272,
+      "audio_duration": 24.912,
+      "source_text": "她正和旁边的短发女生说笑着收拾东西，似乎在讨论晚上去哪里吃饭。\n陆轩整理了一下衣领，感受着体内澎湃的力量和脱胎换骨后的自信，迈开脚步，不紧不慢地朝着张依甯的方向走去。\n他身材挺拔，加上高达96的颜值，气质卓然，即使在人群中也格外显眼。"
+    },
+    {
+      "id": "r041",
+      "title": "campus_approach",
+      "subtitle": "原文音频 883.4-906.7 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 883.392,
+      "audio_end": 906.72,
+      "audio_duration": 23.328,
+      "source_text": "一些还没离开的女生，目光不由自主地被他吸引，偷偷地打量着这个帅得有些过分的同级生。\n张依甯和她的同伴刚拿起包，准备离开座位。\n“张依甯同学。”一个清朗而略带磁性的声音在她身后响起。\n张依甯下意识地停下脚步，和同伴一起回过头。"
+    },
+    {
+      "id": "r042",
+      "title": "campus_approach",
+      "subtitle": "原文音频 906.8-924.6 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 906.84,
+      "audio_end": 924.552,
+      "audio_duration": 17.712,
+      "source_text": "当看清来人时，她和她的同伴都愣了一下。\n眼前的男生，身形高挑，面容俊朗得不像话，皮肤白皙，眼神明亮，嘴角噙着一抹若有若无的笑意，整个人散发着一种阳光又略带侵略性的魅力。"
+    },
+    {
+      "id": "r043",
+      "title": "campus_approach",
+      "subtitle": "原文音频 924.7-937.7 秒",
+      "still": "Lu Xuan approaches Zhang Yining and her short-haired friend among lingering students in the lecture hall; his polished confidence draws glances, Zhang Yining turns with a curious sweet smile.",
+      "motion": "Lu Xuan steps into their space and speaks politely, the friend reacts with excited gossip while Zhang Yining studies his face.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 924.672,
+      "audio_end": 937.68,
+      "audio_duration": 13.008,
+      "source_text": "“你……谁啊？有事吗？”张依甯眨了眨眼，语气带着一丝不易察觉的审视和好奇。\n虽然不认识，但这颜值，确实让她有点意外。"
+    },
+    {
+      "id": "r044",
+      "title": "secret_whisper",
+      "subtitle": "原文音频 937.8-961.7 秒",
+      "still": "Close intimate but tense lecture hall shot: Lu Xuan leans near Zhang Yining and quietly whispers a secret about her exam record; her sweet smile freezes and her face turns pale.",
+      "motion": "The background students blur as Lu Xuan whispers; Zhang Yining's eyes widen, her friend steps away unaware, and the power dynamic shifts.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 937.8,
+      "audio_end": 961.728,
+      "audio_duration": 23.928,
+      "source_text": "旁边的短发女生用胳膊肘轻轻撞了撞张依甯，压低声音，兴奋地八卦道：“哇，甯甯，这帅哥谁啊？咱们班的吗？我怎么一点印象都没有？该不会是专门来找你表白的吧？肯定是的！”\n张依甯听同伴这么一说，心里那点小小的虚荣感立刻升腾起来。"
+    },
+    {
+      "id": "r045",
+      "title": "secret_whisper",
+      "subtitle": "原文音频 961.8-982.5 秒",
+      "still": "Close intimate but tense lecture hall shot: Lu Xuan leans near Zhang Yining and quietly whispers a secret about her exam record; her sweet smile freezes and her face turns pale.",
+      "motion": "The background students blur as Lu Xuan whispers; Zhang Yining's eyes widen, her friend steps away unaware, and the power dynamic shifts.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 961.848,
+      "audio_end": 982.536,
+      "audio_duration": 20.688,
+      "source_text": "她原本打算随便应付一句就走的，但看到陆轩这张脸，又有点犹豫了。\n这长相，绝对是校草级别的，甚至比学校里公认的那几个还要耐看。\n她矜持地拨了一下耳边的粉色碎发，脸上重新挂上甜美的笑容：“你好，请问你找我有什么事吗？”"
+    },
+    {
+      "id": "r046",
+      "title": "secret_whisper",
+      "subtitle": "原文音频 982.7-1008.0 秒",
+      "still": "Close intimate but tense lecture hall shot: Lu Xuan leans near Zhang Yining and quietly whispers a secret about her exam record; her sweet smile freezes and her face turns pale.",
+      "motion": "The background students blur as Lu Xuan whispers; Zhang Yining's eyes widen, her friend steps away unaware, and the power dynamic shifts.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 982.656,
+      "audio_end": 1007.976,
+      "audio_duration": 25.32,
+      "source_text": "陆轩看着她那副故作姿态的样子，心中冷笑，脸上却依旧保持着温和的微笑：“同学你好，我叫陆轩，咱们是同班的。确实有点事情想跟你单独聊聊。”\n“哦？陆轩？”张依甯在脑海里搜索了一下，对这个名字毫无印象。不过这不重要，她更在意的是对方找她的目的。"
+    },
+    {
+      "id": "r047",
+      "title": "secret_whisper",
+      "subtitle": "原文音频 1008.1-1029.5 秒",
+      "still": "Close intimate but tense lecture hall shot: Lu Xuan leans near Zhang Yining and quietly whispers a secret about her exam record; her sweet smile freezes and her face turns pale.",
+      "motion": "The background students blur as Lu Xuan whispers; Zhang Yining's eyes widen, her friend steps away unaware, and the power dynamic shifts.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "friend",
+        "students"
+      ],
+      "audio_start": 1008.096,
+      "audio_end": 1029.504,
+      "audio_duration": 21.408,
+      "source_text": "“有什么事不能在这里说吗？”她看了一眼周围还没走完的学生，心里盘算着。\n如果他真是来表白的，这么多人看着，自己再“矜持”地拒绝掉，岂不是更能衬托自己的魅力和“清纯”？\n到时候随便找人拍个视频发到校园墙，又能收割一波关注。"
+    },
+    {
+      "id": "r048",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1029.6-1052.8 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1029.624,
+      "audio_end": 1052.76,
+      "audio_duration": 23.136,
+      "source_text": "陆轩仿佛看穿了她的心思，向前走近一步，身体微微前倾，用只有两人能听清的音量，在她耳边低声说道：“有些话，在这里说，我怕你等会儿会哭出来，那就不太好看了。”\n他的声音不高，却带着一种奇异的穿透力，钻进张依甯的耳朵里。\n张依甯脸上的笑容一僵。"
+    },
+    {
+      "id": "r049",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1052.9-1074.6 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1052.88,
+      "audio_end": 1074.576,
+      "audio_duration": 21.696,
+      "source_text": "陆轩看着她瞬间变化的脸色，嘴角的笑意更深了些，继续用气声补充道：“是关于……你高考成绩的事情哦。”\n这几个字如同晴天霹雳，瞬间击中了张依甯心中最隐秘的角落！她的脸色“唰”地一下变得有些苍白，眼神里掠过一丝难以置信的惊慌。"
+    },
+    {
+      "id": "r050",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1074.7-1096.4 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1074.696,
+      "audio_end": 1096.392,
+      "audio_duration": 21.696,
+      "source_text": "高考成绩？他怎么会知道？！不可能！这件事只有她和她爸，还有那个李主任知道！\n她猛地抬头看向陆轩，眼神里充满了惊疑和警惕。\n眼前的男生，笑容依旧温和，但那双清澈的眼睛深处，却仿佛藏着能洞悉一切的寒芒。"
+    },
+    {
+      "id": "r051",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1096.5-1109.6 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1096.512,
+      "audio_end": 1109.568,
+      "audio_duration": 13.056,
+      "source_text": "“好……好吧。”张依甯几乎是立刻改口，声音都有些不稳，她强装镇定地对旁边的同伴笑了笑，“我们找个安静点的地方说吧，这里确实有点吵。”"
+    },
+    {
+      "id": "r052",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1109.7-1131.7 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1109.688,
+      "audio_end": 1131.672,
+      "audio_duration": 21.984,
+      "source_text": "旁边的短发女生虽然觉得奇怪，但看到张依甯坚持，也没多问，只是用“我懂的”眼神看了看两人，识趣地说道：“行，那我先去食堂占座啦，你快点过来哦！”说完，便自己先走了。\n张依甯深吸一口气，努力平复狂跳的心脏，看向陆轩：“跟我来吧。”"
+    },
+    {
+      "id": "r053",
+      "title": "abandoned_stairwell",
+      "subtitle": "原文音频 1131.8-1156.0 秒",
+      "still": "Dim abandoned stairwell corner on campus, dusty steps and gray wall light; Zhang Yining turns on Lu Xuan with panic hidden behind anger while he remains relaxed and unreadable.",
+      "motion": "Zhang Yining raises her voice and folds her arms defensively; Lu Xuan only watches in silence, letting the fear build in the stale stairwell air.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1131.792,
+      "audio_end": 1155.96,
+      "audio_duration": 24.168,
+      "source_text": "陆轩嘴角那抹意味深长的笑容，在她看来，此刻充满了危险的气息。\n第3章 贱人，你有讨价还价的资格吗\n张依甯带着陆轩七拐八绕，最终停在了一个废弃楼梯的拐角处。\n这里光线昏暗，积着一层薄灰，空气里有种沉闷的味道，平时几乎不会有人过来。"
+    },
+    {
+      "id": "r054",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1156.1-1168.2 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1156.08,
+      "audio_end": 1168.176,
+      "audio_duration": 12.096,
+      "source_text": "一停下脚步，张依甯立刻转过身，之前刻意维持的甜美笑容消失得无影无踪，取而代之的是一种混合着惊慌和色厉内荏的表情。"
+    },
+    {
+      "id": "r055",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1168.3-1186.7 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1168.296,
+      "audio_end": 1186.704,
+      "audio_duration": 18.408,
+      "source_text": "她的声音带着一丝不易察觉的颤抖，却故意拔高了语调：“你……你刚刚胡说八道些什么？谁告诉你我高考成绩有问题的？我警告你，饭可以乱吃，话不能乱说！再敢造谣，信不信我立刻去告你诽谤！”"
+    },
+    {
+      "id": "r056",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1186.8-1204.4 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1186.824,
+      "audio_end": 1204.44,
+      "audio_duration": 17.616,
+      "source_text": "她双手抱在胸前，试图用这种姿态掩饰内心的慌乱，但那微微泛白的指节和急促的呼吸却出卖了她。\n陆轩却像是没感受到她的“威胁”，依旧是那副云淡风轻的样子，甚至还带着点玩味的笑意。"
+    },
+    {
+      "id": "r057",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1204.6-1227.4 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1204.56,
+      "audio_end": 1227.408,
+      "audio_duration": 22.848,
+      "source_text": "他什么也没说，只是用那双脱胎换骨后变得格外清澈明亮的眼睛，静静地、专注地看着她。\n这目光像是有穿透力一般，看得张依甯心里直发毛，后背窜起一股凉意。\n他……他不会真的知道什么吧？不可能！绝对不可能！那件事做得天衣无缝！"
+    },
+    {
+      "id": "r058",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1227.5-1247.2 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1227.528,
+      "audio_end": 1247.16,
+      "audio_duration": 19.632,
+      "source_text": "“呵呵，”陆轩终于轻笑出声，打破了这令人窒息的沉默，“张依甯同学，是不是胡说，你自己心里没点数吗？还是说，需要我帮你回忆一下？”\n他慢条斯理地掏出手机，指尖在屏幕上划了几下，然后将屏幕转向张依甯。"
+    },
+    {
+      "id": "r059",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1247.3-1267.7 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1247.28,
+      "audio_end": 1267.68,
+      "audio_duration": 20.4,
+      "source_text": "屏幕上显示的，正是一张成绩单的模糊照片，上面的名字和身份证号清晰可见，正是她张依甯，但那个分数，却比她档案里的低了整整五十分！\n张依甯的瞳孔猛地一缩，心脏像是被一只无形的手攥紧了，几乎要跳出嗓子眼。"
+    },
+    {
+      "id": "r060",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1267.8-1291.1 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1267.8,
+      "audio_end": 1291.104,
+      "audio_duration": 23.304,
+      "source_text": "但残存的理智让她强行镇定下来，她甚至挤出一个僵硬的笑容：“呵，这算什么？一张不知道哪里来的破照片？现在P图技术那么发达，谁知道是真是假？再说，全国同名同姓的人多了去了，凭什么说这就是我？”\n她还在嘴硬，还在做最后的挣扎。"
+    },
+    {
+      "id": "r061",
+      "title": "proof_on_phone",
+      "subtitle": "原文音频 1291.2-1309.8 秒",
+      "still": "Lu Xuan shows Zhang Yining his phone in the dim stairwell; blurred proof images suggest score records, family connections, transfers, and admissions-office traces, no readable text; Zhang Yining's confidence collapses.",
+      "motion": "Lu Xuan swipes slowly through proof panels; Zhang Yining's pupils tighten and her shoulders sink as each implication lands.",
+      "cast": [
+        "luxuan",
+        "zhang_yining",
+        "father_shadow",
+        "officials"
+      ],
+      "audio_start": 1291.224,
+      "audio_end": 1309.8,
+      "audio_duration": 18.576,
+      "source_text": "“哦？是吗？”陆轩挑了挑眉，似乎对她的反应早有预料。\n他收回手机，手指再次点了几下，这次，屏幕上出现的是一个PPT的封面，标题赫然写着“关于张依甯高考成绩异常情况调查报告”。"
+    },
+    {
+      "id": "r062",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1309.9-1328.0 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1309.92,
+      "audio_end": 1328.04,
+      "audio_duration": 18.12,
+      "source_text": "他没有立刻给张依甯看详细内容，而是不紧不慢地说道：“同名同姓？那张建国这个名字，应该不算大众吧？市教育局副处级干部，主管招生相关工作……这个信息，够不够具体？”\n张建国！"
+    },
+    {
+      "id": "r063",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1328.2-1339.8 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1328.16,
+      "audio_end": 1339.8,
+      "audio_duration": 11.64,
+      "source_text": "这三个字如同重锤，狠狠砸在了张依甯的心上！她的脸色瞬间惨白如纸，再也维持不住任何表情，只剩下纯粹的恐惧。"
+    },
+    {
+      "id": "r064",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1339.9-1356.8 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1339.92,
+      "audio_end": 1356.768,
+      "audio_duration": 16.848,
+      "source_text": "陆轩欣赏着她骤变的脸色，嘴角的弧度更深了：“这份PPT里，可不止一张照片那么简单。通话记录摘要、银行转账流水截图、内部操作流程描述……十几页的证据链，足够详细了吧？"
+    },
+    {
+      "id": "r065",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1356.9-1380.3 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1356.888,
+      "audio_end": 1380.264,
+      "audio_duration": 23.376,
+      "source_text": "你说，我要是把它匿名发到学校论坛，或者干脆捅给那些最喜欢搞大新闻的媒体，让广大网友们帮忙分析分析，会怎么样？”\n他的声音依旧温和，甚至带着笑意，但在张依甯听来，却比魔鬼的低语还要可怕。\n每一个字，都像是一把冰冷的刀子，剐着她的神经。"
+    },
+    {
+      "id": "r066",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1380.4-1400.4 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1380.384,
+      "audio_end": 1400.4,
+      "audio_duration": 20.016,
+      "source_text": "她怎么也想不通，这个之前在班级里毫无存在感的男生，怎么会知道这么多？\n这些连她自己都不完全清楚的细节，他是从哪里弄到的？！\n恐惧如同潮水般将她淹没，她的身体开始不受控制地微微颤抖，牙齿甚至有些打颤。"
+    },
+    {
+      "id": "r067",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1400.5-1423.0 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1400.52,
+      "audio_end": 1423.008,
+      "audio_duration": 22.488,
+      "source_text": "“不……不要……”她终于彻底崩溃了，声音带着哭腔，看向陆轩的眼神充满了哀求，“别……别发出去……求你了……”\n陆轩好整以暇地看着她，等着她的下文。\n张依甯咬着下唇，嘴唇几乎被咬出血来。她知道，自己完了，彻底落到这个神秘的男生手里了。"
+    },
+    {
+      "id": "r068",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1423.1-1445.7 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1423.128,
+      "audio_end": 1445.664,
+      "audio_duration": 22.536,
+      "source_text": "她深吸一口气，像是下定了某种决心：“你说吧……你要多少钱？只要你不把这些东西说出去，把……把那个PPT给我，多少钱我都给你！一万？两万？还是……五万？”\n她小心翼翼地报出自己能承受的极限，眼神里带着一丝希冀。"
+    },
+    {
+      "id": "r069",
+      "title": "blackmail_bargain",
+      "subtitle": "原文音频 1445.8-1466.7 秒",
+      "still": "Zhang Yining in the abandoned stairwell pleads and bargains, trying to stay composed while fear breaks through; Lu Xuan stands close with a cold smile, phone held low as leverage.",
+      "motion": "She tries offering money and threatening back, but Lu Xuan steps forward calmly, forcing her bravado to drain away.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1445.784,
+      "audio_end": 1466.688,
+      "audio_duration": 20.904,
+      "source_text": "在她看来，对方费这么大劲，肯定是图财。\n“噗嗤……”陆轩像是听到了什么天大的笑话，直接笑了出来。\n“五万？张依甯同学，你是不是对自己的前途，还有你那位副处级爸爸的仕途，有什么误解？在你眼里，这些就值五万块？”"
+    },
+    {
+      "id": "r070",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1466.8-1489.0 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1466.808,
+      "audio_end": 1489.032,
+      "audio_duration": 22.224,
+      "source_text": "他的笑声在空旷的楼梯间回荡，显得格外刺耳。\n张依甯的脸更白了，她发现对方根本看不上这点钱。\n绝望之下，她反而生出一丝破罐子破摔的狠厉：“那你到底想怎么样？！你别太过分！要是逼急了我，大不了鱼死网破！谁也别想好过！”"
+    },
+    {
+      "id": "r071",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1489.2-1506.0 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1489.152,
+      "audio_end": 1505.976,
+      "audio_duration": 16.824,
+      "source_text": "“鱼死网破？”陆轩脸上的笑容渐渐敛去，眼神变得冰冷。\n“你好像没搞清楚状况。鱼，肯定是会死的，死得透透的。至于网……”他顿了顿，向前逼近一步，居高临下地看着她。"
+    },
+    {
+      "id": "r072",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1506.1-1525.0 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1506.096,
+      "audio_end": 1525.008,
+      "audio_duration": 18.912,
+      "source_text": "“你觉得，你爸那张靠关系织起来的破网，能保住他自己吗？到时候他自身都难保，泥菩萨过江，还想着替你出头收拾我？你是活在梦里吗？”\n这番话如同一盆冰水，瞬间浇灭了张依甯心中最后一丝侥幸。"
+    },
+    {
+      "id": "r073",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1525.1-1549.3 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1525.128,
+      "audio_end": 1549.32,
+      "audio_duration": 24.192,
+      "source_text": "是啊，一旦事情曝光，爸爸肯定会被牵连，甚至可能锒铛入狱，哪里还有能力报复谁？\n她彻底没了底气，眼神黯淡下来，肩膀也垮了下去，像是一朵被暴雨打蔫的花。\n她喃喃地问：“那……那你到底要什么？钱你不要……”\n说到这里，她的脑子里忽然闪过一个念头。"
+    },
+    {
+      "id": "r074",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1549.4-1572.6 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1549.44,
+      "audio_end": 1572.552,
+      "audio_duration": 23.112,
+      "source_text": "从小到大，因为外貌出众，向她献殷勤、用各种手段吸引她注意力的男生数不胜数。\n难道……难道这个陆轩，兜了这么大一个圈子，其实是想……\n一丝红晕悄然爬上她的脸颊，她下意识地挺直了腰板，眼神里也恢复了一点属于“班花”的矜持和复杂的情绪。"
+    },
+    {
+      "id": "r075",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1572.7-1582.7 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1572.672,
+      "audio_end": 1582.68,
+      "audio_duration": 10.008,
+      "source_text": "她抬起下巴，语气带着几分自以为是的了然：“呵，我明白了。你费这么大功夫，不就是想让我做你女朋友吗？”"
+    },
+    {
+      "id": "r076",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1582.8-1602.0 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1582.8,
+      "audio_end": 1602.024,
+      "audio_duration": 19.224,
+      "source_text": "她甚至撩了一下耳边的粉色碎发，努力让自己看起来更有魅力：“想追我，你早说嘛，用得着搞这些吓唬人的东西吗？看在你这么‘用心’的份上，我或许可以……”\n她的话还没说完，陆轩突然伸手，一把捏住了她光洁小巧的下巴。"
+    },
+    {
+      "id": "r077",
+      "title": "cold_finale",
+      "subtitle": "原文音频 1602.1-1624.2 秒",
+      "still": "Final tense stairwell close-up: Zhang Yining misreads Lu Xuan's intent and tries to recover her charm; Lu Xuan's expression turns icy, his hand stops her chin briefly in a controlled non-graphic gesture of dominance.",
+      "motion": "Zhang Yining lifts her chin with false confidence, then freezes as Lu Xuan cuts her off; the camera holds on his cold rejection and her shocked silence.",
+      "cast": [
+        "luxuan",
+        "zhang_yining"
+      ],
+      "audio_start": 1602.144,
+      "audio_end": 1624.152,
+      "audio_duration": 22.008,
+      "source_text": "力道不算很大，却带着一种不容置疑的控制力，让她后面的话全都卡在了喉咙里。\n“贱人！”陆轩的声音冰冷刺骨，眼神里充满了毫不掩饰的厌恶和嘲讽。\n“都到这个时候了，你还真把自己当成那个高高在上的女神呢？做我女朋友？你也配？”"
+    }
+  ]
+}
